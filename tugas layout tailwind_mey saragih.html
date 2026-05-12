@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MEYSKIN</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="bg-rose-50 text-gray-800">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full bg-white/80 backdrop-blur shadow z-50">
+      <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-rose-400">
+          <i class="fa-solid fa-spa"></i> MEYSKIN
+        </h1>
+
+        <ul class="hidden md:flex gap-6 text-gray-600">
+          <li><a href="#home" class="hover:text-rose-400">Beranda</a></li>
+          <li><a href="#produk" class="hover:text-rose-400">Produk</a></li>
+          <li><a href="#kontak" class="hover:text-rose-400">Kontak</a></li>
+        </ul>
+
+        <button class="hidden md:block bg-rose-400 text-white px-4 py-2 rounded-full">
+          Belanja
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home"
+      class="min-h-screen flex items-center justify-center text-center bg-gradient-to-b from-rose-100 to-white pt-24">
+      <div class="max-w-2xl">
+
+        <h1 class="text-5xl font-bold mb-4">
+          Cantik Natural dengan
+          <span class="text-rose-400">MEYSKIN</span>
+        </h1>
+
+        <p class="text-gray-600 mb-6">
+          Produk skincare & cosmetic pilihan Mey untuk tampilan lebih glowing, fresh, dan percaya diri ✨
+        </p>
+
+        <a href="#produk" class="bg-rose-400 text-white px-6 py-3 rounded-full shadow">
+          Lihat Produk
+        </a>
+      </div>
+    </section>
+
+    <!-- PRODUK -->
+    <section id="produk" class="py-20 text-center">
+      <h2 class="text-3xl font-bold mb-4">Katalog Produk</h2>
+      <p class="text-gray-600 mb-12">Pilihan terbaik dari MEYSKIN 💕</p>
+
+      <div class="grid md:grid-cols-3 gap-10 px-6">
+
+        <!-- PRODUK 1 -->
+        <div class="bg-white p-5 rounded-2xl shadow hover:shadow-xl transition">
+          <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa"
+            class="rounded-xl mb-4 w-full h-60 object-cover" />
+          <h3 class="font-bold text-lg">Lipstick Pink Nude</h3>
+          <p class="text-gray-500 text-sm">Warna natural & elegan</p>
+          <p class="text-rose-400 font-bold mt-2">Rp 75.000</p>
+        </div>
+
+        <!-- PRODUK 2 -->
+        <div class="bg-white p-5 rounded-2xl shadow hover:shadow-xl transition">
+          <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc"
+            class="rounded-xl mb-4 w-full h-60 object-cover" />
+          <h3 class="font-bold text-lg">Skincare Glow Set</h3>
+          <p class="text-gray-500 text-sm">Bikin kulit sehat & glowing</p>
+          <p class="text-rose-400 font-bold mt-2">Rp 150.000</p>
+        </div>
+
+        <!-- PRODUK 3 -->
+        <div class="bg-white p-5 rounded-2xl shadow hover:shadow-xl transition">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348"
+            class="rounded-xl mb-4 w-full h-60 object-cover" />
+          <h3 class="font-bold text-lg">Make Up Set</h3>
+          <p class="text-gray-500 text-sm">Tampil lebih cantik</p>
+          <p class="text-rose-400 font-bold mt-2">Rp 120.000</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="py-20 bg-rose-400 text-center text-white">
+      <h2 class="text-3xl font-bold mb-4">Pesan Sekarang</h2>
+      <p class="mb-6 text-rose-100">Hubungi MEYSKIN untuk order & info produk 💕</p>
+
+      <div class="space-y-3 text-lg">
+
+        <p>
+          <i class="fa-brands fa-instagram"></i>
+          Instagram:
+          <a href="https://instagram.com/meysaragih_" target="_blank" class="font-semibold underline">
+            @meysaragih_
+          </a>
+        </p>
+
+        <p>
+          <i class="fa-solid fa-phone"></i>
+          WhatsApp:
+          <a href="https://wa.me/6288263588527" target="_blank" class="font-semibold underline">
+            088263588527
+          </a>
+        </p>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 text-center py-6">
+      <p>© 2026 MEYSKIN | Owner: Mey saragih💕</p>
+    </footer>
+
+  </body>
+</html>
